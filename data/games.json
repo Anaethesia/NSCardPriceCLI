@@ -954,8 +954,7 @@
         "game_id": "137"
       },
       "hangzhouxizi": {
-        "game_id": "357",
-        "uuid": "6c99e77fba4f44f9ac46b767fd079f0b"
+        "game_id": ""
       },
       "hailuo": {
         "game_id": "1099"
@@ -5120,7 +5119,7 @@
         "uuid": "6c99e77fba4f44f9ac46b767fd079f0b"
       },
       "hailuo": {
-        "game_id": "1240"
+        "game_id": "1113"
       },
       "mogushijian": {
         "game_id": ""
@@ -5147,7 +5146,7 @@
         "uuid": "6c99e77fba4f44f9ac46b767fd079f0b"
       },
       "hailuo": {
-        "game_id": ""
+        "game_id": "1240"
       },
       "mogushijian": {
         "game_id": ""
