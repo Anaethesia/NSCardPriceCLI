@@ -10,7 +10,9 @@ import (
 	"nscardprice/internal/logging"
 )
 
-const version = "0.1.0"
+// version can be overridden at build time:
+// go build -ldflags "-X nscardprice/internal/cli.version=v0.2.0" ./cmd/nscardprice
+var version = "0.1.0"
 
 // NewCommand builds the root cobra command tree.
 func NewCommand() *cobra.Command {
